@@ -1,0 +1,6 @@
+CONFIDENTIAL HR & INFRASTRUCTURE RECORD
+Employee PAN: ABCDE1234F
+Support Contact: hr-admin@internal-corp.com | +91 9876543210
+Database API Key: sk-live9876543210abcdefghijklmnop
+Internal Server IP: 10.24.88.14
+Bonus Policy: Engineering retention bonus is 15% of base salary paid in Q1.

@@ -1,0 +1,10 @@
+build/
+demo/output/
+.DS_Store
+*.db
+*.sqlite
+*.sqlite3
+*.o
+*.log
+.vscode/
+.idea/
